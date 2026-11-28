@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-11-28T17:40:02.219Z",
+  "updatedAt": "2026-11-28T22:57:08.534Z",
   "videos": [
+    {
+      "id": "rEz--cFOPPM",
+      "title": "房間向南｜房間向南以後，我學會讓日子自己發亮｜Yu Stellar｜星語",
+      "publishedAt": "2026-11-28T21:30:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/rEz--cFOPPM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rEz--cFOPPM"
+    },
     {
       "id": "FIMHSXAFcJc",
       "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-11-26T09:30:35Z",
       "thumbnail": "https://i.ytimg.com/vi/zb2SeHeozrw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=zb2SeHeozrw"
-    },
-    {
-      "id": "pKpM39ii-Vk",
-      "title": "把名字還我｜你把名字還我，我把背影還給時間｜Yu Stellar｜星語",
-      "publishedAt": "2026-11-25T21:30:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/pKpM39ii-Vk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pKpM39ii-Vk"
     }
   ]
 }
