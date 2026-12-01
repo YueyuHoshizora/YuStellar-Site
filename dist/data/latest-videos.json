@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-01T02:25:33.570Z",
+  "updatedAt": "2026-12-01T19:47:15.935Z",
   "videos": [
+    {
+      "id": "35N-0MysZIc",
+      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-01T09:30:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/35N-0MysZIc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=35N-0MysZIc"
+    },
     {
       "id": "vlAF6iC8UDE",
       "title": "睡前留盞燈｜我留一盞燈給夜，不再留一扇門等夢｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-11-28T21:30:15Z",
       "thumbnail": "https://i.ytimg.com/vi/rEz--cFOPPM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=rEz--cFOPPM"
-    },
-    {
-      "id": "FIMHSXAFcJc",
-      "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
-      "publishedAt": "2026-11-28T09:30:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/FIMHSXAFcJc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FIMHSXAFcJc"
     }
   ]
 }
