@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-03T17:34:22.662Z",
+  "updatedAt": "2026-12-04T09:17:13.535Z",
   "videos": [
+    {
+      "id": "DIkMD9RCGco",
+      "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-03T21:30:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/DIkMD9RCGco/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DIkMD9RCGco"
+    },
     {
       "id": "w4p1ftk8t9Q",
       "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-12-01T21:30:07Z",
       "thumbnail": "https://i.ytimg.com/vi/JpBeA3cZv7I/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JpBeA3cZv7I"
-    },
-    {
-      "id": "35N-0MysZIc",
-      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
-      "publishedAt": "2026-12-01T09:30:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/35N-0MysZIc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=35N-0MysZIc"
     }
   ]
 }
