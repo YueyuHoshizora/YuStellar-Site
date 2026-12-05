@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-04T09:17:13.535Z",
+  "updatedAt": "2026-12-05T00:59:14.374Z",
   "videos": [
+    {
+      "id": "o3yy6KVn0nA",
+      "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-04T21:30:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/o3yy6KVn0nA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=o3yy6KVn0nA"
+    },
     {
       "id": "DIkMD9RCGco",
       "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-12-01T21:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/TvHH_QOrWCQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=TvHH_QOrWCQ"
-    },
-    {
-      "id": "JpBeA3cZv7I",
-      "title": "愛你，也不想你為我放棄夢想｜《傘下多一寸》｜Yu Stellar｜星語",
-      "publishedAt": "2026-12-01T21:30:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/JpBeA3cZv7I/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=JpBeA3cZv7I"
     }
   ]
 }
