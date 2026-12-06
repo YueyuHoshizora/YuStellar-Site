@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-05T23:50:02.486Z",
+  "updatedAt": "2026-12-06T21:47:31.199Z",
   "videos": [
+    {
+      "id": "6OzcMpOQWr8",
+      "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-06T21:30:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/6OzcMpOQWr8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6OzcMpOQWr8"
+    },
     {
       "id": "1QObP3Qqpwg",
       "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-12-02T21:30:05Z",
       "thumbnail": "https://i.ytimg.com/vi/-zET8uMw7IA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-zET8uMw7IA"
-    },
-    {
-      "id": "r7yY4MBDUJk",
-      "title": "各自的光｜最溫柔的結局，是祝福後各自發光｜Yu Stellar｜星語",
-      "publishedAt": "2026-12-02T09:30:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/r7yY4MBDUJk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=r7yY4MBDUJk"
     }
   ]
 }
