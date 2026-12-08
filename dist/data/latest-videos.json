@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-06T21:47:31.199Z",
+  "updatedAt": "2026-12-08T02:47:35.227Z",
   "videos": [
+    {
+      "id": "C-zaYRkGNW0",
+      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-07T21:30:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/C-zaYRkGNW0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=C-zaYRkGNW0"
+    },
     {
       "id": "6OzcMpOQWr8",
       "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-12-03T09:30:34Z",
       "thumbnail": "https://i.ytimg.com/vi/w4p1ftk8t9Q/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=w4p1ftk8t9Q"
-    },
-    {
-      "id": "-zET8uMw7IA",
-      "title": "不是不夠愛，是不想再弄丟自己｜《週六留白》｜Yu Stellar｜星語",
-      "publishedAt": "2026-12-02T21:30:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/-zET8uMw7IA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-zET8uMw7IA"
     }
   ]
 }
