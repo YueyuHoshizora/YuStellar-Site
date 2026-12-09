@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-08T02:47:35.227Z",
+  "updatedAt": "2026-12-09T00:22:13.896Z",
   "videos": [
+    {
+      "id": "X2rMWS0WxdE",
+      "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-08T21:30:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/X2rMWS0WxdE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X2rMWS0WxdE"
+    },
     {
       "id": "C-zaYRkGNW0",
       "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-12-03T21:30:02Z",
       "thumbnail": "https://i.ytimg.com/vi/DIkMD9RCGco/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=DIkMD9RCGco"
-    },
-    {
-      "id": "w4p1ftk8t9Q",
-      "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
-      "publishedAt": "2026-12-03T09:30:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/w4p1ftk8t9Q/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=w4p1ftk8t9Q"
     }
   ]
 }
