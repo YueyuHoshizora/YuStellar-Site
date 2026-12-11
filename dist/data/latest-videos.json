@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-10T01:53:03.741Z",
+  "updatedAt": "2026-12-11T08:08:29.990Z",
   "videos": [
+    {
+      "id": "A5CJXqdKJ6E",
+      "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-10T21:30:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/A5CJXqdKJ6E/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=A5CJXqdKJ6E"
+    },
     {
       "id": "gnhqJldHz3g",
       "title": "不是有了另一半，才有人惦記你｜《多添一副碗筷》｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-12-05T21:30:15Z",
       "thumbnail": "https://i.ytimg.com/vi/1QObP3Qqpwg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1QObP3Qqpwg"
-    },
-    {
-      "id": "o3yy6KVn0nA",
-      "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
-      "publishedAt": "2026-12-04T21:30:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/o3yy6KVn0nA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=o3yy6KVn0nA"
     }
   ]
 }
