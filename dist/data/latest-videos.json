@@ -1,7 +1,14 @@
 {
   "playlistId": "UU4sQ-mQ_AiZrNtSOEzqY7FA",
-  "updatedAt": "2026-12-12T01:30:34.110Z",
+  "updatedAt": "2026-12-13T06:22:36.918Z",
   "videos": [
+    {
+      "id": "vp55u6kULYk",
+      "title": "你還回舊物，我不替它讀出承諾｜《失物招領》｜Yu Stellar｜星語",
+      "publishedAt": "2026-12-12T21:30:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/vp55u6kULYk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vp55u6kULYk"
+    },
     {
       "id": "NL-TgHT5KcY",
       "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
@@ -36,13 +43,6 @@
       "publishedAt": "2026-12-07T21:30:23Z",
       "thumbnail": "https://i.ytimg.com/vi/C-zaYRkGNW0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=C-zaYRkGNW0"
-    },
-    {
-      "id": "6OzcMpOQWr8",
-      "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
-      "publishedAt": "2026-12-06T21:30:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/6OzcMpOQWr8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6OzcMpOQWr8"
     }
   ]
 }
